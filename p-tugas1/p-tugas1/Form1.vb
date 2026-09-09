@@ -37,16 +37,6 @@ Public Class Form1
 
         End Select
 
-        Dim lokasiFoto As String = Path.Combine(
-            Application.StartupPath,
-            "Assets",
-            namaFile
-        )
-
-        If File.Exists(lokasiFoto) Then
-            picImage.Image = Image.FromFile(lokasiFoto)
-        End If
-
     End Sub
 
     Private Sub btnLogin_Click(sender As Object, e As EventArgs) Handles btnLogin.Click
@@ -67,6 +57,9 @@ Public Class Form1
                 Dim form2 As New Form2()
                 form2.Show()
                 Me.Hide()
+                txtNama.Clear()
+                txtNIM.Clear()
+
 
             Else
 
@@ -95,12 +88,8 @@ Public Class Form1
     End Sub
 
     Private Sub txtNama_KeyPress(sender As Object, e As KeyPressEventArgs) Handles txtNama.KeyPress
-        If Not Char.IsLetter(e.KeyChar) AndAlso
-      Not Char.IsWhiteSpace(e.KeyChar) AndAlso
-      Not Char.IsControl(e.KeyChar) Then
-
+        If Not Char.IsControl(e.KeyChar) AndAlso Not Char.IsLetter(e.KeyChar) Then
             e.Handled = True
-
         End If
     End Sub
 End Class

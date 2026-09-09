@@ -43,4 +43,14 @@ Public Class Form2
             e.Handled = True
         End If
     End Sub
+
+    Private Sub Button1_Click(sender As Object, e As EventArgs) Handles btnKeluar.Click
+        Form1.Show()
+        Me.Close()
+
+    End Sub
+
+    Private Sub txtNominal_TextChanged(sender As Object, e As EventArgs) Handles txtNominal.TextChanged
+
+    End Sub
 End Class

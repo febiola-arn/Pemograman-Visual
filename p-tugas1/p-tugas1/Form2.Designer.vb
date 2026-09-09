@@ -29,6 +29,7 @@ Partial Class Form2
         lblRp = New Label()
         txtNominal = New TextBox()
         btnHitung = New Button()
+        btnKeluar = New Button()
         SuspendLayout()
         ' 
         ' lblPajak1
@@ -92,11 +93,21 @@ Partial Class Form2
         btnHitung.Text = "Hitung"
         btnHitung.UseVisualStyleBackColor = True
         ' 
+        ' btnKeluar
+        ' 
+        btnKeluar.Location = New Point(278, 377)
+        btnKeluar.Name = "btnKeluar"
+        btnKeluar.Size = New Size(112, 34)
+        btnKeluar.TabIndex = 7
+        btnKeluar.Text = "Keluar"
+        btnKeluar.UseVisualStyleBackColor = True
+        ' 
         ' Form2
         ' 
         AutoScaleDimensions = New SizeF(10F, 25F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(800, 450)
+        Controls.Add(btnKeluar)
         Controls.Add(btnHitung)
         Controls.Add(txtNominal)
         Controls.Add(lblRp)
@@ -105,7 +116,7 @@ Partial Class Form2
         Controls.Add(lblPajak2)
         Controls.Add(lblPajak1)
         Name = "Form2"
-        Text = "Form2"
+        Text = "Form Pajak"
         ResumeLayout(False)
         PerformLayout()
     End Sub
@@ -117,4 +128,5 @@ Partial Class Form2
     Friend WithEvents lblRp As Label
     Friend WithEvents txtNominal As TextBox
     Friend WithEvents btnHitung As Button
+    Friend WithEvents btnKeluar As Button
 End Class

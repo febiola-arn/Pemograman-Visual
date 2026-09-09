@@ -89,6 +89,7 @@ Partial Class Form1
         picImage.Location = New Point(270, 12)
         picImage.Name = "picImage"
         picImage.Size = New Size(160, 160)
+        picImage.SizeMode = PictureBoxSizeMode.Zoom
         picImage.TabIndex = 6
         picImage.TabStop = False
         ' 
@@ -115,7 +116,7 @@ Partial Class Form1
         Controls.Add(lblNama)
         Controls.Add(lblRole)
         Name = "Form1"
-        Text = "Form1"
+        Text = "Form Login"
         CType(picImage, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()
